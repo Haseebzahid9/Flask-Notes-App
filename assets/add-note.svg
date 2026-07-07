@@ -1,0 +1,11 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="40" fill="#eef4ff"/>
+  <rect x="120" y="100" width="960" height="120" rx="24" fill="#ffffff"/>
+  <rect x="220" y="220" width="760" height="60" rx="16" fill="#eff6ff"/>
+  <rect x="220" y="310" width="760" height="320" rx="24" fill="#ffffff"/>
+  <rect x="260" y="360" width="660" height="24" rx="12" fill="#4f46e5"/>
+  <rect x="260" y="410" width="520" height="18" rx="9" fill="#94a3b8"/>
+  <rect x="260" y="450" width="520" height="18" rx="9" fill="#94a3b8"/>
+  <rect x="260" y="490" width="520" height="18" rx="9" fill="#94a3b8"/>
+  <text x="120" y="80" fill="#111827" font-family="Arial, sans-serif" font-size="40" font-weight="700">Add Note</text>
+</svg>

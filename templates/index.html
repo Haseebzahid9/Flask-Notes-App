@@ -1,0 +1,64 @@
+{% extends 'base.html' %}
+
+{% block content %}
+  <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-4 gap-3">
+    <div>
+      <h1 class="h3 fw-bold">Your Notes</h1>
+      <p class="text-muted mb-0">Keep your ideas organized in one place.</p>
+    </div>
+    <div class="d-flex gap-2 flex-wrap">
+      <a href="{{ url_for('add_note') }}" class="btn btn-primary">
+        <i class="bi bi-plus-circle me-2"></i>Add Note
+      </a>
+    </div>
+  </div>
+
+  <div class="row g-3 align-items-end mb-4">
+    <div class="col-lg-8">
+      <form action="{{ url_for('search') }}" method="post" class="d-flex gap-2">
+        <input type="text" name="query" class="form-control" placeholder="Search notes by title" value="{{ search_query }}">
+        <button type="submit" class="btn btn-outline-secondary">Search</button>
+      </form>
+    </div>
+    <div class="col-lg-4 text-lg-end">
+      <span class="badge bg-info-subtle text-info-emphasis fs-6">Total Notes: {{ total_notes }}</span>
+    </div>
+  </div>
+
+  {% if notes %}
+    <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">
+      {% for note in notes %}
+        <div class="col">
+          <div class="card note-card h-100 shadow-sm">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <h5 class="card-title mb-0">{{ note.title }}</h5>
+                <span class="badge bg-light text-dark">{{ note.created_at[:10] }}</span>
+              </div>
+              <p class="card-text text-muted">
+                {{ note.content[:140] }}{% if note.content|length > 140 %}...{% endif %}
+              </p>
+            </div>
+            <div class="card-footer bg-white border-0 d-flex justify-content-between">
+              <a href="{{ url_for('edit_note', note_id=note.id) }}" class="btn btn-outline-primary btn-sm">
+                <i class="bi bi-pencil-square me-1"></i>Edit
+              </a>
+              <form action="{{ url_for('delete_note_route', note_id=note.id) }}" method="post" onsubmit="return confirm('Delete this note?');">
+                <button type="submit" class="btn btn-outline-danger btn-sm">
+                  <i class="bi bi-trash me-1"></i>Delete
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="empty-state text-center py-5">
+      <i class="bi bi-journal-plus display-1 text-muted"></i>
+      <h3 class="mt-3">No notes yet</h3>
+      <p class="text-muted">Create your first note to get started.</p>
+      <a href="{{ url_for('add_note') }}" class="btn btn-primary">Create Note</a>
+    </div>
+  {% endif %}
+{% endblock %}

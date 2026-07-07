@@ -1,0 +1,10 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="40" fill="#eef4ff"/>
+  <rect x="120" y="120" width="960" height="120" rx="24" fill="#ffffff"/>
+  <circle cx="260" cy="300" r="80" fill="#eff6ff"/>
+  <rect x="420" y="260" width="540" height="80" rx="40" fill="#ffffff"/>
+  <rect x="460" y="290" width="460" height="24" rx="12" fill="#4f46e5"/>
+  <rect x="460" y="340" width="380" height="18" rx="9" fill="#94a3b8"/>
+  <path d="M520 430C520 414.745 533.746 401 549 401H685C700.254 401 714 414.745 714 430V466C714 481.255 700.254 495 685 495H549C533.746 495 520 481.255 520 466V430Z" fill="#4f46e5"/>
+  <text x="120" y="80" fill="#111827" font-family="Arial, sans-serif" font-size="40" font-weight="700">Search Notes</text>
+</svg>

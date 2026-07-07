@@ -1,0 +1,11 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="40" fill="#eef4ff"/>
+  <rect x="80" y="80" width="1040" height="120" rx="24" fill="#ffffff"/>
+  <rect x="120" y="140" width="220" height="24" rx="12" fill="#4f46e5"/>
+  <rect x="120" y="190" width="420" height="18" rx="9" fill="#94a3b8"/>
+  <rect x="120" y="260" width="480" height="120" rx="24" fill="#ffffff"/>
+  <rect x="120" y="410" width="480" height="120" rx="24" fill="#ffffff"/>
+  <rect x="640" y="260" width="420" height="120" rx="24" fill="#ffffff"/>
+  <rect x="640" y="410" width="420" height="120" rx="24" fill="#ffffff"/>
+  <text x="120" y="100" fill="#111827" font-family="Arial, sans-serif" font-size="40" font-weight="700">Home Page</text>
+</svg>
